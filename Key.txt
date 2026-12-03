@@ -1,0 +1,9 @@
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyD2fbz1NQDxGGlV6BUsMZxxgBLxZE_flls",
+  authDomain: "bombeke-lab-inventory-tracker.firebaseapp.com",
+  projectId: "bombeke-lab-inventory-tracker",
+  storageBucket: "bombeke-lab-inventory-tracker.firebasestorage.app",
+  messagingSenderId: "437715942065",
+  appId: "1:437715942065:web:13bac9ec29ff1f1d6c0090"
+};
